@@ -1,0 +1,56 @@
+.hero {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 10%;
+  gap: 40px;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.hero-content p:first-child {
+  color: #a78bfa;
+  font-size: 20px;
+}
+
+.hero-content h1 {
+  font-size: 60px;
+  margin: 10px 0;
+}
+
+.hero-content h2 {
+  font-size: 32px;
+  color: #a78bfa;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  color: #b5b5c0;
+  line-height: 1.8;
+}
+
+.hero-content button {
+  padding: 12px 28px;
+  background: #9b5cf6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  margin-top: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-content button:hover {
+  background: #7041d8;
+}
+
+.hero-image img {
+  width: 320px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 50%;
+}
