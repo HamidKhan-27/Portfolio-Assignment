@@ -4,7 +4,7 @@ function Navebar() {
     <nav>
       <ul>
         <li>
-          <a href="#home">Home</a>
+          <a href="#hero">Home</a>
         </li>
         <li>
           <a href="#hero">About</a>

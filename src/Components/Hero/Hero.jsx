@@ -1,3 +1,4 @@
+import heroImage from "./hero-image.png";
 import "./Hero.css";
 function Hero() {
   return (
@@ -21,7 +22,7 @@ function Hero() {
         </button>
       </div>
       <div className="hero-image">
-        <img src="" alt="Profile" />
+        <img src={heroImage} alt="Developer illustration" />
       </div>
     </section>
   );

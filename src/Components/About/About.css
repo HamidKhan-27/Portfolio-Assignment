@@ -22,7 +22,7 @@
   display: block;
   width: 65px;
   height: 4px;
-  background-color: #a78bfa;
+  background: linear-gradient(90deg, #a78bfa, #9b5cf6);
   margin: 12px auto;
   border-radius: 5px;
 }
@@ -48,4 +48,27 @@
   font-size: 16px;
   line-height: 1.9;
   margin-bottom: 18px;
+}
+
+@media (max-width: 600px) {
+  .about {
+    padding: 70px 6%;
+  }
+
+  .about-heading h2 {
+    font-size: 32px;
+  }
+
+  .about-content h3 {
+    font-size: 26px;
+  }
+
+  .about-content h4 {
+    font-size: 18px;
+  }
+
+  .about-content p {
+    font-size: 15px;
+    line-height: 1.8;
+  }
 }

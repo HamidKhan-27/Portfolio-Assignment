@@ -4,6 +4,9 @@ nav {
   align-items: center;
   padding: 20px 8%;
   background-color: #18181f;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
 }
 
 nav ul {
@@ -22,4 +25,19 @@ nav ul li a {
 
 nav ul li a:hover {
   color: #a78bfa;
+}
+
+@media (max-width: 600px) {
+  nav {
+    padding: 18px 5%;
+  }
+
+  nav ul {
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  nav ul li a {
+    font-size: 14px;
+  }
 }
