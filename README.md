@@ -1,14 +1,8 @@
 # React Portfolio Website
 
-A simple and modern portfolio website built using React.js as part of a **Saylani Web Development assignment**.
+A simple and modern portfolio website built using **React.js** as part of a Saylani Web Development assignment.
 
-This project was created for learning and assignment purposes. It is not intended to be a final personal or professional portfolio.
-
-## 📌 Project Overview
-
-The purpose of this project is to practice React.js fundamentals, component-based development, reusable components, and CSS styling by building a simple portfolio website.
-
-The design features a dark theme with purple accents, clean layouts, and interactive hover effects.
+This project focuses on practicing React fundamentals, reusable components, and modern CSS styling. It is developed for learning and assignment purposes, not as a final personal or professional portfolio.
 
 ## ✨ Features
 
@@ -31,6 +25,38 @@ The design features a dark theme with purple accents, clean layouts, and interac
 - Devicon CDN
 - Vite
 
+## 🚀 Getting Started
+
+To run this project locally:
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/HamidKhan-27/Portfolio-Assignment.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd Portfolio-Assignment
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+## 🌐 Live Demo
+
+[View Live Website](https://portfolio-assignment-hamid.vercel.app/)
+
 ## 🎯 Learning Objectives
 
 Through this assignment, I practiced:
@@ -45,9 +71,9 @@ Through this assignment, I practiced:
 
 ## 📚 Project Purpose
 
-This website was developed specifically as a **Saylani React assignment** to improve my frontend development and React.js skills.
+This website was developed specifically as a **Saylani React assignment** to improve my frontend development skills and understanding of React.js.
 
-It is a practice project and should not be considered my final personal portfolio.
+It is a practice project and not my final personal portfolio.
 
 ## 👨‍💻 Author
 
